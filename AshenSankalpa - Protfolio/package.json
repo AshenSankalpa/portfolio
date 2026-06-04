@@ -1,0 +1,23 @@
+{
+  "name": "ashensankalpa-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium, modern personal portfolio website for Ashen Sankalpa Jayasooriya",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "portfolio",
+    "ashen-sankalpa",
+    "fullstack",
+    "developer",
+    "vite"
+  ],
+  "author": "Ashen Sankalpa Jayasooriya",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.2.11"
+  }
+}
